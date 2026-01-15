@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from api.email_controller import router as email_controller
+from pkg.api.email_controller import router as email_controller
 
 
 app = FastAPI(

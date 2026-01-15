@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Docker
+*.env.local
+docker-compose.override.yml
+
+# LocalStack temp files
+localstack.log
